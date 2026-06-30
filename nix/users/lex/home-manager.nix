@@ -57,7 +57,7 @@ in {
     j = "jj";
     h = "hunk";
     cat = "bat";
-    ll = "eza -l -g --icons";
+    ll = "eza -l -g --icons --group-directories-first";
     lla = "ll -a";
     ".." = "cd ..";
     oc = "opencode attach --dir . http://0.0.0.0:4096";

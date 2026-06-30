@@ -40,6 +40,12 @@
 
   services.tailscale.enable = true;
 
+  services.openssh.enable = true;
+  services.openssh.extraConfig = ''
+    PasswordAuthentication no
+    KbdInteractiveAuthentication no
+  '';
+
   users.users.${currentSystemUser} = {
     home = "/Users/${currentSystemUser}";
     shell = pkgs.fish;

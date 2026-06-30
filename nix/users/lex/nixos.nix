@@ -43,5 +43,8 @@
     ];
     hashedPassword = "$6$NJCdi9SrCRnoWnpR$ub4tttotBZj6W.qnbIcro8JeKRLH3le0tpJXCeeKGEe4QHgvtOAeIhM2EP5H5sqMJqKaXFsZ.rlRceZbxi27..";
     shell = pkgs.fish;
+    openssh.authorizedKeys.keys = [
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAII2n8tRZeipkWkzisBYqEn2jOEjWycat96rMe619Wysv lex"
+    ];
   };
 }
