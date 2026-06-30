@@ -6,8 +6,14 @@
   homebrew = {
     enable = true;
     taps = [
-      "nikitabobko/tap"
-      "slashtable/cask"
+      {
+        name = "nikitabobko/tap";
+        trusted = true;
+      }
+      {
+        name = "slashtable/cask";
+        trusted = true;
+      }
     ];
     brews = [
       "mas"
