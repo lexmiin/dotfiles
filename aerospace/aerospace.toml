@@ -1,15 +1,5 @@
 start-at-login = true
 
-after-startup-command = [
-    '''exec-and-forget /etc/profiles/per-user/lex/bin/borders \
-  active_color=0xff7DAEA3 \
-  inactive_color=0xff434856 \
-  width=3.0 \
-  hidpi=on \
-  blacklist=1Password,Raycast,Portal,CleanShot\ X,ClearVPN,System\ Settings,Parcel,Portal,Pictogram,TV,SoundSource,Klack
-  ''',
-]
-
 key-mapping.preset = 'qwerty'
 
 default-root-container-layout = 'tiles'

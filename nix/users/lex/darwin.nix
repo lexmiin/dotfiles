@@ -34,7 +34,7 @@
       "the-unarchiver"
       "thaw"
       "iina"
-      "codex-app"
+      "chatgpt"
     ];
     masApps = {
       "Wipr" = 1320666476;

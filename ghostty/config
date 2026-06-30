@@ -20,4 +20,6 @@ macos-icon-screen-color = sky blue
 
 auto-update-channel = tip
 
+shell-integration-features = ssh-env,ssh-terminfo
+
 config-file = ?linux/config

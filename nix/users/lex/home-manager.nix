@@ -69,18 +69,15 @@ in {
       kubectl
       eza
       wget
-      coreutils
       awscli2
       tldr
       uv
       just
       hyperfine
-      bun
       nodejs
-      elixir
+      beam29Packages.elixir_1_20
       jj-starship
       hunk
-      pitchfork
       codex
       mergiraf
       rustup
@@ -88,7 +85,7 @@ in {
     ]
     ++ lib.optionals isDarwin [
       _1password-cli
-      jankyborders
+      coreutils
       gnused
     ]
     ++ lib.optionals isLinux [
@@ -103,7 +100,6 @@ in {
     ./home-manager/fish.nix
     ./home-manager/fnox.nix
     ./home-manager/zoxide.nix
-    ./home-manager/kitty.nix
     ./home-manager/tmux.nix
     ./home-manager/fzf.nix
     ./home-manager/gh.nix
