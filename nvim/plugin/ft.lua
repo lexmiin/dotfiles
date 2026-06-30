@@ -1,7 +1,6 @@
 vim.filetype.add({
     filename = {
-        ['.prettierrc'] = 'yaml',
-        ['.eslintrc'] = 'yaml',
+        ['.prettierrc'] = 'json',
         ['.env'] = 'sh',
         ['.envrc'] = 'sh',
         ['.env.production'] = 'sh',

@@ -22,4 +22,7 @@ return {
             },
         },
     },
+    {
+        'rafikdraoui/jj-diffconflicts',
+    },
 }

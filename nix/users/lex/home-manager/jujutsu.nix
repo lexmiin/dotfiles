@@ -22,6 +22,22 @@
         "closest_bookmark(to)" = "heads(::to & bookmarks())";
         "today_mine()" = "mine() & author_date(after:\"yesterday 23:59\")";
       };
+      merge-tools = {
+        diffconflicts = {
+          program = "nvim";
+          merge-tool-edits-conflict-markers = true;
+          merge-args = [
+            "-c"
+            "let g:jj_diffconflicts_marker_length=$marker_length"
+            "-c"
+            "JJDiffConflicts!"
+            "$output"
+            "$base"
+            "$left"
+            "$right"
+          ];
+        };
+      };
       ui = {
         default-command = "log";
         pager = [

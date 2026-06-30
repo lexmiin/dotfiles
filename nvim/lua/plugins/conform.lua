@@ -68,7 +68,7 @@ return {
             typescript = function(bufnr) return { first(bufnr, 'oxfmt', 'prettierd') } end,
             typescriptreact = function(bufnr) return { first(bufnr, 'oxfmt', 'prettierd') } end,
             html = function(bufnr) return { first(bufnr, 'oxfmt', 'prettierd') } end,
-            svelte = { 'prettierd' },
+            svelte = function(bufnr) return { first(bufnr, 'oxfmt', 'prettierd') } end,
             astro = { 'prettierd' },
             json = function(bufnr) return { first(bufnr, 'oxfmt', 'prettierd') } end,
             jsonc = function(bufnr) return { first(bufnr, 'oxfmt', 'prettierd') } end,
