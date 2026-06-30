@@ -14,7 +14,8 @@
     jj-starship.url = "github:dmmulroy/jj-starship";
     codex-cli-nix.url = "github:sadjow/codex-cli-nix";
     hunk.url = "github:modem-dev/hunk";
-    fnox-nix.url = "github:lexmiin/fnox-nix";
+    fnox.url = "github:lexmiin/fnox-nix";
+    aube.url = "github:lexmiin/aube-nix";
   };
 
   outputs = inputs @ {
@@ -28,7 +29,8 @@
     overlays = [
       inputs.jj-starship.overlays.default
       inputs.codex-cli-nix.overlays.default
-      inputs.fnox-nix.overlays.default
+      inputs.fnox.overlays.default
+      inputs.aube.overlays.default
       (final: _prev: {
         hunk = inputs.hunk.packages.${final.stdenv.hostPlatform.system}.hunk;
       })

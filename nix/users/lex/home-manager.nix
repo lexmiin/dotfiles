@@ -84,6 +84,7 @@ in {
       codex
       mergiraf
       rustup
+      aube
     ]
     ++ lib.optionals isDarwin [
       _1password-cli
