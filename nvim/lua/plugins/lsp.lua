@@ -1,5 +1,3 @@
-local lsp_configs = require('config.lsp')
-
 return {
     {
         'mason-org/mason-lspconfig.nvim',
@@ -13,6 +11,7 @@ return {
     {
         'neovim/nvim-lspconfig',
         event = 'BufReadPre',
+        dependencies = { 'b0o/schemastore.nvim' },
         config = function()
             vim.api.nvim_create_autocmd('LspAttach', {
                 group = vim.api.nvim_create_augroup('lsp-attach', { clear = true }),
@@ -59,6 +58,8 @@ return {
                     end,
                 },
             })
+
+            local lsp_configs = require('config.lsp')
 
             for server_name, config in pairs(lsp_configs) do
                 vim.lsp.config[server_name] = config

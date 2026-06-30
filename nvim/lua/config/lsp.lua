@@ -83,4 +83,23 @@ return {
             },
         },
     },
+    yamlls = {
+        settings = {
+            yaml = {
+                schemaStore = {
+                    enable = false,
+                    url = '',
+                },
+                schemas = require('schemastore').yaml.schemas(),
+            },
+        },
+    },
+    jsonls = {
+        settings = {
+            json = {
+                schemas = require('schemastore').json.schemas(),
+                validate = { enable = true },
+            },
+        },
+    },
 }
