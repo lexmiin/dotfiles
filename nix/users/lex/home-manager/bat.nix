@@ -1,8 +1,4 @@
-{
-  currentTheme,
-  pkgs,
-  ...
-}: {
+{pkgs, ...}: {
   programs.bat = {
     enable = true;
     config = {
@@ -10,10 +6,6 @@
         "*.astro:TypeScriptReact"
         "*.mdx:Markdown"
       ];
-      theme =
-        if currentTheme == "light"
-        then "GitHub"
-        else "gruvbox";
       line-range = ":300";
       style = "numbers,grid,header";
     };

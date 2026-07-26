@@ -30,6 +30,9 @@
       git_commit = {
         disabled = true;
       };
+      python = {
+        python_binary = [["uv" "run" "python"] "python3"];
+      };
       custom = {
         jj = {
           when = "${pkgs.jj-starship}/bin/jj-starship detect";

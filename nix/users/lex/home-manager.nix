@@ -50,13 +50,17 @@ in {
       XCURSOR_THEME = "Adwaita";
     };
 
+  home.sessionPath = [
+    "${config.xdg.dataHome}/aube/bin"
+  ];
+
   home.shellAliases = {
     g = "git";
     c = "clear";
     q = "exit";
     j = "jj";
     h = "hunk";
-    cat = "bat";
+    cat = "bat --theme auto:system --theme-dark gruvbox --theme-light GitHub";
     ll = "eza -l -g --icons --group-directories-first";
     lla = "ll -a";
     ".." = "cd ..";
