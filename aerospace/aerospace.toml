@@ -1,3 +1,5 @@
+config-version = 2
+
 start-at-login = true
 
 key-mapping.preset = 'qwerty'
@@ -174,5 +176,10 @@ run = 'layout floating'
 
 [[on-window-detected]]
 if.app-id = 'com.raycast-x.macos'
+check-further-callbacks = true
+run = 'layout floating'
+
+[[on-window-detected]]
+if.app-id = 'org.openlogi.openlogi'
 check-further-callbacks = true
 run = 'layout floating'

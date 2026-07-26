@@ -38,10 +38,9 @@ return {
             return newVirtText
         end,
     },
-    keys = {
-        { 'zR', function() require('ufo').openAllFolds() end, desc = 'Open all folds' },
-        { 'zM', function() require('ufo').closeAllFolds() end, desc = 'Close all folds' },
-        { 'zo', '<Cmd>foldopen<CR>', desc = 'Open fold using vim function' },
-        { 'zc', '<Cmd>foldclose<CR>', desc = 'Close fold using vim function' },
-    },
+    config = function(_, opts)
+        require('ufo').setup(opts)
+        vim.keymap.set('n', 'zR', require('ufo').openAllFolds)
+        vim.keymap.set('n', 'zM', require('ufo').closeAllFolds)
+    end,
 }
