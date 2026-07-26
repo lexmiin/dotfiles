@@ -35,6 +35,7 @@
       "thaw"
       "iina"
       "chatgpt"
+      "openlogi"
     ];
     masApps = {
       "Wipr" = 1320666476;

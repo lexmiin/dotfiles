@@ -83,6 +83,7 @@ in {
       jj-starship
       hunk
       codex
+      claude-code
       mergiraf
       rustup
       aube

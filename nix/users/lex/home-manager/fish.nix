@@ -9,9 +9,7 @@
       # Go
       set -gx PATH $GOPATH/bin $PATH
 
-      # fzf
-      set -g FZF_PREVIEW_FILE_CMD "bat --style=numbers --color=always --line-range :500"
-      set -g FZF_LEGACY_KEYBINDINGS 0
+      set fzf_preview_file_cmd bat --style=numbers --color=always --line-range :500 --theme auto:system --theme-dark gruvbox --theme-light GitHub
 
       if test -e "$HOME/.config/fish/local.fish"
         source "$HOME/.config/fish/local.fish"
@@ -39,8 +37,6 @@
 
           fish_vi_key_bindings
           fzf_configure_bindings --directory=\co
-          # prevent iterm2 from closing when typing Ctrl-D (EOF)
-          bind \cd delete-char
         '';
       };
       add_to_path = {
