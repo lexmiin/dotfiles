@@ -1,8 +1,48 @@
+local function use_uv_for_pypi()
+    local Result = require('mason-core.result')
+    local path = require('mason-core.path')
+    local compiler = require('mason-core.installer.compiler')
+    local pypi = require('mason-core.installer.compiler.compilers.pypi')
+
+    local uv = setmetatable({
+        ---@async
+        ---@param ctx InstallContext
+        ---@param source ParsedPypiSource
+        install = function(ctx, source)
+            if vim.fn.executable('uv') ~= 1 then return pypi.install(ctx, source) end
+
+            return Result.try(function(try)
+                ctx:promote_cwd()
+                try(ctx.spawn.uv({ 'venv', 'venv' }))
+                try(ctx.spawn.uv({
+                    'pip',
+                    'install',
+                    source.extra and ('%s[%s]==%s'):format(source.package, source.extra, source.version)
+                        or ('%s==%s'):format(source.package, source.version),
+                    source.extra_packages or vim.NIL,
+                    env = {
+                        VIRTUAL_ENV = path.concat({ ctx.cwd:get(), 'venv' }),
+                    },
+                }))
+            end)
+        end,
+    }, { __index = pypi })
+
+    compiler.register_compiler('pypi', uv)
+end
+
 return {
     {
         'mason-org/mason-lspconfig.nvim',
         dependencies = {
-            { 'mason-org/mason.nvim', opts = {}, cmd = 'Mason' },
+            {
+                'mason-org/mason.nvim',
+                cmd = 'Mason',
+                config = function()
+                    require('mason').setup()
+                    use_uv_for_pypi()
+                end,
+            },
             'neovim/nvim-lspconfig',
         },
         event = 'BufReadPre',
