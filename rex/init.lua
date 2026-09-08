@@ -13,10 +13,10 @@ rex.bind("ctrl+t>shift+j", "pane.split", { direction = "down" })
 rex.bind("ctrl+t>shift+k", "pane.split", { direction = "up" })
 rex.bind("ctrl+t>shift+l", "pane.split", { direction = "right" })
 
-rex.bind("ctrl+t>alt+h", "pane.move", { direction = "left" })
-rex.bind("ctrl+t>alt+j", "pane.move", { direction = "down" })
-rex.bind("ctrl+t>alt+k", "pane.move", { direction = "up" })
-rex.bind("ctrl+t>alt+l", "pane.move", { direction = "right" })
+rex.bind("ctrl+t>alt+shift+h", "pane.move", { direction = "left" })
+rex.bind("ctrl+t>alt+shift+j", "pane.move", { direction = "down" })
+rex.bind("ctrl+t>alt+shift+k", "pane.move", { direction = "up" })
+rex.bind("ctrl+t>alt+shift+l", "pane.move", { direction = "right" })
 
 rex.bind("ctrl+t>f", "pane.float")
 
