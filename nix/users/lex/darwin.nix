@@ -14,6 +14,10 @@
         name = "slashtable/cask";
         trusted = true;
       }
+      {
+        name = "anomalyco/tap";
+        trusted = true;
+      }
     ];
     casks = [
       "ghostty"
@@ -33,14 +37,11 @@
       "iina"
       "chatgpt"
       "openlogi"
+      "hex"
     ];
   };
 
   system.primaryUser = currentSystemUser;
-
-  # Lets GUI-launched programs find their config in ~/.config. Nushell on
-  # macOS otherwise reads ~/Library/Application Support/nushell.
-  launchd.user.envVariables.XDG_CONFIG_HOME = "/Users/${currentSystemUser}/.config";
 
   services.tailscale.enable = true;
 
