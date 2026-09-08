@@ -15,9 +15,6 @@
         trusted = true;
       }
     ];
-    brews = [
-      "mas"
-    ];
     casks = [
       "ghostty"
       "raycast"
@@ -37,10 +34,6 @@
       "chatgpt"
       "openlogi"
     ];
-    masApps = {
-      "Wipr" = 1320666476;
-      "Parcel" = 639968404;
-    };
   };
 
   system.primaryUser = currentSystemUser;

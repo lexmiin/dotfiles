@@ -17,6 +17,8 @@
         ];
         d = ["diff"];
         retrunk = ["rebase" "--onto" "trunk()"];
+        gp = ["git" "push"];
+        gf = ["git" "fetch"];
       };
       revset-aliases = {
         "closest_bookmark(to)" = "heads(::to & bookmarks())";
