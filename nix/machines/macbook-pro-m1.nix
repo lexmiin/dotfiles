@@ -42,9 +42,9 @@
   system.defaults.dock = {
     autohide = true;
     persistent-apps = [
+      "/Applications/Rex.app"
       "/Applications/Helium.app"
       "/Applications/Spotify.app"
-      "/Applications/Ghostty.app"
     ];
   };
 

@@ -132,6 +132,7 @@ in {
     enable = true;
     localBinInPath = true;
     configFile.nvim.source = mkOutOfStoreSymlink "${dotfilesPath}/nvim";
+    configFile."rex/init.lua".source = mkOutOfStoreSymlink "${dotfilesPath}/rex/init.lua";
     configFile.niri = lib.mkIf isLinux {
       source = mkOutOfStoreSymlink "${dotfilesPath}/niri";
     };
