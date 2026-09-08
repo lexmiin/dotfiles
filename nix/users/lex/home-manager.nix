@@ -23,7 +23,7 @@
   inherit (config.lib.file) mkOutOfStoreSymlink;
 in {
   # Don't touch this, Home Manager can be updated without changing this value
-  home.stateVersion = "24.11";
+  home.stateVersion = "26.11";
 
   home.username = currentSystemUser;
   home.homeDirectory = homeDirectory;
