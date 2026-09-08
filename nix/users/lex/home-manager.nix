@@ -125,6 +125,9 @@ in {
     ./home-manager/swayidle.nix
   ];
 
+  programs.bash.enable = true;
+  programs.zsh.enable = true;
+
   xdg = {
     enable = true;
     localBinInPath = true;
