@@ -43,7 +43,6 @@ in {
   home.sessionVariables =
     {
       PAGER = "less -FirSwX";
-      LEX_THEME = currentTheme;
     }
     // lib.optionalAttrs isLinux {
       XCURSOR_SIZE = "24";
