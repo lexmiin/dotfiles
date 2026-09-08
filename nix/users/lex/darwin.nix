@@ -11,10 +11,6 @@
         trusted = true;
       }
       {
-        name = "slashtable/cask";
-        trusted = true;
-      }
-      {
         name = "anomalyco/tap";
         trusted = true;
       }
@@ -30,12 +26,13 @@
       "firefox"
       "telegram"
       "slack"
-      "slashtable"
       "httpie-desktop"
       "the-unarchiver"
       "thaw"
       "iina"
       "chatgpt"
+      "claude"
+      "claude-duet"
       "openlogi"
       "hex"
     ];

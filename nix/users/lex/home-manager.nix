@@ -84,6 +84,7 @@ in {
       mergiraf
       rustup
       aube
+      pi-coding-agent
     ]
     ++ lib.optionals isDarwin [
       _1password-cli
