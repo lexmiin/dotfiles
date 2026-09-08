@@ -10,11 +10,11 @@
   pkgs,
   ...
 }: let
-  isDarwin = pkgs.stdenv.isDarwin;
-  isLinux = pkgs.stdenv.isLinux;
+  isDarwin = pkgs.stdenv.hostPlatform.isDarwin;
+  isLinux = pkgs.stdenv.hostPlatform.isLinux;
 
   homeDirectory =
-    if pkgs.stdenv.isDarwin
+    if isDarwin
     then "/Users/${currentSystemUser}"
     else "/home/${currentSystemUser}";
 
