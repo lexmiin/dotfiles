@@ -6,7 +6,7 @@ return {
             'MunifTanjim/nui.nvim',
             'nvim-mini/mini.icons',
         },
-        cmd = { 'DiffEditor' },
+        cmd = { 'HunkDiffEditor' },
         opts = {},
     },
     {
