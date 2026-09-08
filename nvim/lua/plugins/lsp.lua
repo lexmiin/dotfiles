@@ -104,6 +104,8 @@ return {
             for server_name, config in pairs(lsp_configs) do
                 vim.lsp.config[server_name] = config
             end
+
+            vim.lsp.enable('nushell')
         end,
     },
     {
