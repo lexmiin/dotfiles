@@ -11,7 +11,6 @@
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
     nix-homebrew.url = "github:zhaofengli-wip/nix-homebrew";
-    jj-starship.url = "github:dmmulroy/jj-starship";
     codex-cli-nix.url = "github:sadjow/codex-cli-nix";
     claude-code-nix.url = "github:sadjow/claude-code-nix";
     hunk.url = "github:modem-dev/hunk";
@@ -28,7 +27,6 @@
     theme = "dark";
 
     overlays = [
-      inputs.jj-starship.overlays.default
       inputs.codex-cli-nix.overlays.default
       inputs.claude-code-nix.overlays.default
       inputs.fnox.overlays.default

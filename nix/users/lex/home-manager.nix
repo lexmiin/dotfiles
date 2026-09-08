@@ -64,7 +64,6 @@ in {
     ll = "eza -l -g --icons --group-directories-first";
     lla = "ll -a";
     ".." = "cd ..";
-    oc = "opencode attach --dir . http://0.0.0.0:4096";
   };
 
   home.packages = with pkgs;
@@ -80,7 +79,6 @@ in {
       hyperfine
       nodejs
       beam29Packages.elixir_1_20
-      jj-starship
       hunk
       codex
       claude-code
