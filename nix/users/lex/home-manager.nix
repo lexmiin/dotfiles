@@ -147,6 +147,9 @@ in {
         keybind = performable:ctrl+v=paste_from_clipboard
       '';
     };
+    configFile."paneru/paneru.toml" = lib.mkIf isDarwin {
+      source = mkOutOfStoreSymlink "${dotfilesPath}/paneru/paneru.toml";
+    };
     configFile."karabiner/karabiner.json" = lib.mkIf isDarwin {
       source = mkOutOfStoreSymlink "${dotfilesPath}/karabiner/karabiner.json";
     };

@@ -1,0 +1,199 @@
+# Modelled on niri/config.kdl, with alt as Mod.
+
+[options]
+focus_follows_mouse = false
+mouse_follows_focus = false
+preset_column_widths = [0.33333, 0.5, 0.66667]
+window_resize_step = 0.1
+create_virtual_workspace_automatically = true
+reap_empty_workspaces = true
+
+# Gaps are this edge padding plus the padding in [windows.all].
+[padding]
+top = 4
+bottom = 4
+left = 4
+right = 4
+
+[swipe]
+continuous = false
+
+# Trackpad swipes off: no [swipe.gesture] fingers_count.
+
+[swipe.scroll]
+modifier = "alt"
+vertical_modifier = "shift"
+
+[decorations]
+workspace_popup_status = false
+
+[decorations.active.border]
+enabled = false
+color = "#7daea3"
+width = 1.5
+
+[bindings]
+# Focus
+window_focus_west = "alt - h"
+window_focus_south = "alt - j"
+window_focus_north = "alt - k"
+window_focus_east = "alt - l"
+window_focus_first = "alt - home"
+window_focus_last = "alt - end"
+
+# Move
+window_swap_west = ["alt + ctrl - h", "alt + ctrl - leftarrow"]
+window_swap_south = ["alt + ctrl - j", "alt + ctrl - downarrow"]
+window_swap_north = ["alt + ctrl - k", "alt + ctrl - uparrow"]
+window_swap_east = ["alt + ctrl - l", "alt + ctrl - rightarrow"]
+window_swap_first = "alt + ctrl - home"
+window_swap_last = "alt + ctrl - end"
+
+# Workspaces
+window_virtual_south = ["alt - u", "alt - pagedown"]
+window_virtual_north = ["alt - i", "alt - pageup"]
+window_virtualmove_south = ["alt + ctrl - u", "alt + ctrl - pagedown"]
+window_virtualmove_north = ["alt + ctrl - i", "alt + ctrl - pageup"]
+window_virtualnum_1 = "alt - 1"
+window_virtualnum_2 = "alt - 2"
+window_virtualnum_3 = "alt - 3"
+window_virtualnum_4 = "alt - 4"
+window_virtualnum_5 = "alt - 5"
+window_virtualnum_6 = "alt - 6"
+window_virtualnum_7 = "alt - 7"
+window_virtualnum_8 = "alt - 8"
+window_virtualnum_9 = "alt - 9"
+window_virtualmovenum_1 = "alt + ctrl - 1"
+window_virtualmovenum_2 = "alt + ctrl - 2"
+window_virtualmovenum_3 = "alt + ctrl - 3"
+window_virtualmovenum_4 = "alt + ctrl - 4"
+window_virtualmovenum_5 = "alt + ctrl - 5"
+window_virtualmovenum_6 = "alt + ctrl - 6"
+window_virtualmovenum_7 = "alt + ctrl - 7"
+window_virtualmovenum_8 = "alt + ctrl - 8"
+window_virtualmovenum_9 = "alt + ctrl - 9"
+
+# Columns
+window_stack = "alt - comma"
+window_unstack = "alt - period"
+window_tabbeddisplay = "alt - w"
+
+# Size
+window_resize = "alt - r"
+window_shrink = "alt + shift - r"
+window_vertical_resize = "alt + ctrl + shift - r"
+window_equalize = "alt + ctrl - r"
+window_fullwidth = "alt - f"
+window_center = "alt - c"
+window_step_shrink = "alt - minus"
+window_step_grow = "alt - equal"
+window_vertical_step_shrink = "alt + shift - minus"
+window_vertical_step_grow = "alt + shift - equal"
+
+# Misc
+window_manage = "alt - v"
+window_togglefloatlayer = "alt + shift - v"
+overview = "alt - o"
+quit = "alt + shift - e"
+
+[windows.all]
+title = ".*"
+width = 0.5
+horizontal_padding = 4
+vertical_padding = 4
+
+# Floating apps.
+# [windows.onepassword]
+# title = ".*"
+# bundle_id = "com.1password.1password"
+# floating = true
+
+[windows.appstore]
+title = ".*"
+bundle_id = "com.apple.AppStore"
+floating = true
+
+[windows.portal]
+title = ".*"
+bundle_id = "app.portal.ios.v1"
+floating = true
+
+[windows.tv]
+title = ".*"
+bundle_id = "com.apple.TV"
+floating = true
+
+[windows.parcel]
+title = ".*"
+bundle_id = "com.mr-brightside.ParcelOSX"
+floating = true
+
+[windows.cleanshot]
+title = ".*"
+bundle_id = "pl.maketheweb.cleanshotx"
+floating = true
+
+[windows.soundsource]
+title = ".*"
+bundle_id = "com.rogueamoeba.soundsource"
+floating = true
+
+[windows.finder]
+title = ".*"
+bundle_id = "com.apple.finder"
+floating = true
+
+[windows.reminders]
+title = ".*"
+bundle_id = "com.apple.reminders"
+floating = true
+
+[windows.orbstack]
+title = ".*"
+bundle_id = "dev.kdrag0n.MacVirt"
+floating = true
+
+# [windows.raindrop]
+# title = ".*"
+# bundle_id = "io.raindrop.macapp"
+# floating = true
+
+# [windows.notion_calendar]
+# title = ".*"
+# bundle_id = "com.cron.electron"
+# floating = true
+
+# [windows.calendar]
+# title = ".*"
+# bundle_id = "com.apple.iCal"
+# floating = true
+
+[windows.raycast]
+title = ".*"
+bundle_id = "com.raycast-x.macos"
+floating = true
+
+[windows.openlogi]
+title = ".*"
+bundle_id = "org.openlogi.openlogi"
+floating = true
+
+[windows.hex]
+title = ".*"
+bundle_id = "anomaly.hex"
+floating = true
+
+# [windows.messages]
+# title = ".*"
+# bundle_id = "com.apple.MobileSMS"
+# floating = true
+
+[windows.aibo]
+title = ".*"
+bundle_id = "com.anthropic.aibo.macOS"
+floating = true
+
+[windows.system_settings]
+title = ".*"
+bundle_id = "com.apple.systempreferences"
+floating = true

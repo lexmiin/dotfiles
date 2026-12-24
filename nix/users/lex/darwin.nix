@@ -7,20 +7,18 @@
     enable = true;
     taps = [
       {
-        name = "nikitabobko/tap";
-        trusted = true;
-      }
-      {
         name = "anomalyco/tap";
         trusted = true;
       }
+    ];
+    brews = [
+      "paneru"
     ];
     casks = [
       "ghostty"
       "raycast"
       "1password"
       "karabiner-elements"
-      "aerospace"
       "spotify"
       "orbstack"
       "firefox"
